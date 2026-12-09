@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG 3D Lite - Battle Royale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container"></div>
+    <div id="damage-flash"></div>
+
+    <!-- HUD -->
+    <div id="hud">
+        <div class="top-bar">
+            <div class="stat-box">TIRIKLAR: <span id="alive-count">16</span></div>
+            <div class="stat-box">ZONA: <span id="zone-radius">120m</span></div>
+            <div class="stat-box">O'LDIRILGAN: <span id="kill-count">0</span></div>
+        </div>
+        <div id="zone-warning">⚠️ ZONADAN TASHQARIDASIZ! XAVFSIZ HUDUDGA KIRING!</div>
+        <div id="crosshair"></div>
+        <div id="hitmarker"></div>
+        <div class="bottom-bar">
+            <div id="ammo-display">AKM | <span id="ammo-count">30</span> / ∞</div>
+            <div class="hp-container">
+                <div id="hp-bar"></div>
+                <div id="hp-text">100 HP</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="overlay">
+        <div class="title">PUBG 3D LITE</div>
+        <div class="subtitle">15 nafar dushmanni yo'q qiling, qisqarib borayotgan ko'k zonadan omon qoling va "Winner Winner Chicken Dinner" g'olibiga aylaning!</div>
+        <div class="controls-info">
+            <div><b>W, A, S, D:</b> Harakatlanish</div>
+            <div><b>Sichqoncha:</b> Nishonga olish (Kamera)</div>
+            <div><b>Chap tugma:</b> O'q uzish</div>
+            <div><b>R tugmasi:</b> O'qdonni almashtirish (Reload)</div>
+            <div><b>Space:</b> Sakrash</div>
+        </div>
+        <button class="btn" id="start-btn">O'YINNI BOSHLASH</button>
+    </div>
+
+    <!-- End Screen -->
+    <div id="end-screen" class="overlay">
+        <div id="end-title" class="title">WINNER WINNER CHICKEN DINNER!</div>
+        <div class="subtitle" id="end-stats">O'ldirilgan dushmanlar: 0 | O'rin: #1</div>
+        <button class="btn" id="restart-btn">QAYTA O'YNASH</button>
+    </div>
+
+    <!-- Three.js kutubxonasi -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
